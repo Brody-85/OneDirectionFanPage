@@ -1,0 +1,136 @@
+header {
+  background-color: #111;
+  color: white;
+  padding: 20px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #e6005c;
+}
+
+header {
+    text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  
+  background: linear-gradient(135deg, #ff9ec4, #b4d9ff);
+  background-attachment: fixed;  /* Keeps the gradient still while scrolling */
+}
+
+/* Card style for an individual member*/
+.member-card {
+  max-width: 920px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin: 22px auto;
+  border: 1px solid rgba(0,0,0,0.04);
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.member-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+  border-color: rgba(230,0,92,0.08);
+}
+
+.member-card img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: 0 0 160px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.member-card h2 {
+  margin-top: 0;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.member-card p {
+  margin: 6px 0;
+  line-height: 1.5;
+  color: #333;
+}
+
+.member-card ul {
+  margin-top: 8px;
+}
+
+/* Content column inside the card*/
+.member-content {
+  flex: 1 1 auto;
+  min-width: 0; 
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.member-content h2 { font-size: 1.35rem; }
+.member-content p, .member-content ul { margin: 6px 0; color: #444; line-height: 1.5; }
+.member-content ul { padding-left: 1.05rem; }
+.member-content strong { color: #111; }
+
+/* Responsive: stack image above text on small screens */
+@media (max-width: 720px) {
+  .member-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .member-card img {
+    width: 180px;
+    height: 180px;
+    flex: 0 0 auto;
+  }
+  .member-card h2 { margin-top: 12px; }
+}
+
+/* Back to Top button */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #fff;
+  color: #e6005c;
+  border: 2px solid rgba(0,0,0,0.06);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  z-index: 9999;
+}
+
+.back-to-top:hover { transform: translateY(-1px); }
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}

@@ -1,0 +1,135 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+header {
+  background-color: #111;
+  color: white;
+  padding: 20px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #e6005c;
+}
+
+header {
+  text-align: center;
+}
+
+.hero {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/One_Direction_logo.svg/1280px-One_Direction_logo.svg.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 250px;
+  background-color: #000;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section {
+  margin: 40px 0;
+}
+
+.section h2 {
+  color: #e6005c;
+  margin-bottom: 15px;
+}
+
+.members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.member {
+  background: white;
+  flex: 1 1 200px;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.member img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+article{
+  background-color: brown;
+  color:white;    
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* Soft 1D-themed gradient */
+  background: linear-gradient(135deg, #ff9ec4, #b4d9ff);
+  background-attachment: fixed;  /* Keeps the gradient still while scrolling */
+}
+
+.song {
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  margin: 6px 0;
+  transition: 0.2s;
+}
+
+.song:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+/* Back to Top button (fixed bottom-right) */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #fff;
+  color: #e6005c; /* red text */
+  border: 2px solid rgba(0,0,0,0.06);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  z-index: 9999;
+}
+
+.back-to-top:hover {
+  background: #fff;
+  transform: translateY(-1px);
+}
+

@@ -1,0 +1,61 @@
+header {
+  background-color: #111;
+  color: white;
+  padding: 20px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #e6005c;
+}
+
+header {
+    text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* Soft 1D-themed gradient */
+  background: linear-gradient(135deg, #ff9ec4, #b4d9ff);
+  background-attachment: fixed;  /* Keeps the gradient still while scrolling */
+}
+
+/* Back to Top button (fixed bottom-right) */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #fff;
+  color: #e6005c; /* red text */
+  border: 2px solid rgba(0,0,0,0.06);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  z-index: 9999;
+}
+
+.back-to-top:hover { transform: translateY(-1px); }
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}

@@ -1,0 +1,146 @@
+header {
+  background-color: #111;
+  color: white;
+  padding: 20px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #e6005c;
+}
+
+header {
+    text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* Soft 1D-themed gradient */
+  background: linear-gradient(135deg, #ff9ec4, #b4d9ff);
+  background-attachment: fixed;  /* Keeps the gradient still while scrolling */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff9ec4, #b4d9ff);
+    color: #222;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+}
+
+h2 {
+    color: #ff0066;
+}
+
+.album {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;            
+  gap: 20px;
+  align-items: stretch;     
+}
+
+ul {
+    line-height: 1.8em;
+}
+
+.song {
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  display: inline-block;
+  margin: 6px 0 6px 0;
+  transition: 0.2s;
+}
+
+.song:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+.album-left {
+  flex: 0 0 45%;             
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.album-left ul {
+  margin: 0;                 /* remove extra list margins inside card */
+  padding-left: 18px;        /* keep bullets aligned nicely */
+}
+
+.album-art {
+  flex: 1 1 auto;            /* image column fills remaining space */
+  height: 100%;              
+  width: 100%;
+  object-fit: cover;         
+  border-radius: 8px;
+}
+
+
+.album-art.take-me-home {
+  width: 50%;           /* make it narrower than full column */
+  height: auto;         /* keep natural aspect ratio */
+  object-fit: contain;  
+  align-self: center;   /* center vertically in the album card */
+  margin-left: auto;    
+  margin-right: 0.5rem;
+}
+
+/* small thumbnail shown next to a song link */
+.thumb {
+  width: 48px;
+  height: auto;
+  vertical-align: middle;
+  margin-left: 8px;
+  border-radius: 4px;
+}
+
+/* Back to Top button (fixed bottom-right) */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #fff;
+  color: #e6005c; /* red text */
+  border: 2px solid rgba(0,0,0,0.06);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  z-index: 9999;
+}
+
+.back-to-top:hover { transform: translateY(-1px); }
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — One Direction Fan Page</title>
+    <link href="contact.css" rel="stylesheet">
+</head>
+<body>
+    <header id="top" class="Header">
+      <h1 id="web-header">Welcome to One Direction Fan Page!</h1>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="member.html">Members</a>
+      <a href="music.html">Music</a>
+      <a href="tour_of_2015.html">Tour of 2015</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    </header>
+
+    <main>
+    <div class="contact-container">
+      <h1>Contact Me</h1>
+
+      <form id="contactForm">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <p class="success" id="successMsg" role="status" aria-live="polite">Message sent successfully!</p>
+
+      <a class="back-link" href="index.html">← Back to Home</a>
+    </div>
+    </main>
+
+    <!-- Back to Home button -->
+    <a href="index.html#top" class="back-to-top" aria-label="Back to top">Back to Home</a>
+</body>
+<footer>
+    <p>&copy; 2025 One Direction Fan Page | Made By Brody Ellis</p>
+  </footer>
+</body>
+</html>
